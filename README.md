@@ -1,6 +1,6 @@
 # Gabriel Mansur
 
-Técnico de infraestrutura de TI, com atuação em redes, monitoramento de ativos e automação em Python. Minha base é o suporte técnico, área em que trabalho desde 2019, e hoje atuo em ambiente de missão crítica, onde uma falha de rede ou de sistema afeta diretamente a operação.
+Técnico de infraestrutura de TI, com atuação em redes, monitoramento de ativos e automação em Python. Minha base é o suporte técnico, área em que trabalho desde 2020, e hoje atuo em ambiente de missão crítica, onde uma falha de rede ou de sistema afeta diretamente a operação.
 
 Em paralelo, curso Tecnologia em Segurança Cibernética e me preparo para certificações na área. Também produzo conteúdo sobre golpes, vazamentos de dados e segurança digital, traduzindo assuntos técnicos para uma linguagem que qualquer pessoa consiga acompanhar.
 
