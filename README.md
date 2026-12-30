@@ -8,13 +8,14 @@ Em paralelo, curso Tecnologia em Segurança Cibernética e me preparo para certi
 
 **NOC Monitor** — aplicativo desktop em Python (PySide6) que desenvolvi para acompanhar a disponibilidade de ativos de rede: varredura Online/Offline, tempo de resposta, histórico de quedas e relatório de conectividade em PDF, com agendamento automático. O repositório público traz o código e uma configuração de exemplo com dados fictícios; a configuração real não é versionada, por segurança.
 
-## Projetos de estudo
+## Outros projetos
 
-Projetos básicos de laboratório, criados para comprovar na prática as competências acima:
+Projetos de estudo/laboratório, criados para praticar e documentar competências. Quando precisam de exemplos, usam dados fictícios:
 
-- **network-diagnostics** — diagnóstico básico de rede em Python: DNS, porta TCP e ping, com saída em texto ou JSON e testes automatizados.
-- **incident-log-analyzer** — analisador de logs em Python que classifica eventos e gera resumo em Markdown para documentação de incidentes.
-- **windows-support-toolkit** — scripts PowerShell somente leitura para apoio ao suporte no Windows: inventário, serviços, disco e adaptadores de rede.
+- **[uptime-sla-reporter](https://github.com/gabrielmansurcoder/uptime-sla-reporter)** — CLI em Python que gera relatórios de disponibilidade, incidentes, MTTR e cumprimento de SLA a partir de verificações de monitoramento em CSV/JSON/JSONL.
+- **[network-diagnostics](https://github.com/gabrielmansurcoder/network-diagnostics)** — diagnóstico básico de rede em Python: DNS, porta TCP e ping, com saída em texto ou JSON e testes automatizados.
+- **[incident-log-analyzer](https://github.com/gabrielmansurcoder/incident-log-analyzer)** — analisador de logs em Python que classifica eventos e gera resumo em Markdown para documentação de incidentes.
+- **[windows-support-toolkit](https://github.com/gabrielmansurcoder/windows-support-toolkit)** — scripts PowerShell somente leitura para apoio ao suporte no Windows: inventário, serviços, disco e adaptadores de rede.
 
 ## Competências
 
